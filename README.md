@@ -11,7 +11,23 @@
 
 ***
 
-## [UPDATE 12/02/2026] Please stand-by for official Galaxy MIDI dataset release :)
+## 🔥Official Galaxy MIDI Dataset Release 🔥
+
+### Core release assets:
+
+* [Main Archive -- tar.gz](https://huggingface.co/datasets/projectlosangeles/Galaxy-MIDI-Dataset/blob/main/Galaxy-MIDI-Dataset-CC-BY-NC-SA.tar.gz)
+* [All MIDIs Features --- LDMB](https://huggingface.co/datasets/projectlosangeles/Galaxy-MIDI-Dataset/blob/main/bin/galaxy_midi_dataset_19893571_midis_features_cc_by_nc_sa.ldmb)
+* [Clean MIDIs Embeddings --- NumPy](https://huggingface.co/datasets/projectlosangeles/midisimx-embeddings/blob/main/galaxy_midi_dataset_15591559_clean_midis_embeddings_1_2_1_2_weighted_cc_by_nc_sa.npy)
+* [Clean MIDIs Embeddings --- Paired MemMap](https://huggingface.co/datasets/projectlosangeles/Galaxy-MIDI-Dataset/blob/main/bin/galaxy_midi_dataset_15591559_clean_midis_embeddings_1_2_1_2_weighted_cc_by_nc_sa.bin)
+* [Sample Embeddings Atlas --- Plots](https://huggingface.co/datasets/projectlosangeles/midisimx-embeddings/tree/main/embeddings_atlas)
+
+### Aux release assets:
+
+* [midisimx](https://github.com/asigalov61/midisimx)
+
+### Bonus relase assets:
+
+* [Galaxy MIDI Search](https://huggingface.co/spaces/projectlosangeles/Galaxy-MIDI-Search)
 
 ***
 
