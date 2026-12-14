@@ -27,7 +27,7 @@
 
 ### Bonus relase assets:
 
-* [Galaxy MIDI Search](https://huggingface.co/spaces/projectlosangeles/Galaxy-MIDI-Search)
+* [Galaxy MIDI Search](https://projectlosangeles-galaxy-midi-search.hf.space/)
 
 ***
 
